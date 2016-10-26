@@ -1,5 +1,5 @@
 ### Descrição
-* **ID**: EU-R4-001
+* **ID**: EU-R4-003
 * **Titulo**: Cadastrar venda
 * **Assunto**: Definir quantidade para o item da venda
 * **Requisito**: R4 - Manter venda
