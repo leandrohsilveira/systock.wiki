@@ -1,3 +1,9 @@
+### Descrição
+* **ID**: EU-R4-001
+* **Titulo**: Cadastrar venda
+* **Assunto**: Selecionar cliente para venda
+* **Requisito**: R4 - Manter venda
+
 ### Objetivo
 Como um Vendedor, selecionar um cliente cadastrado através de seu nome, para registrar uma nova venda;
 
