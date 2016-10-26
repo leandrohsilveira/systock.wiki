@@ -1,3 +1,5 @@
+# [Termo de abertura](Termo-de-Abertura)
+
 # Estórias de usuário
 R4 - Manter venda
 * [EU-R4-001 Selecionar cliente para venda](Selecionar-cliente-para-venda)
