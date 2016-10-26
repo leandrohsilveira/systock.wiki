@@ -1,4 +1,4 @@
-## CT-R1-UNI-001 - Cadastrar produto
+## CT-R1-UNI-001 - Entidade produto
 Testar as validações dos campos referente ao cadastro de Produto.
 * **Versão**: 1.0.0 release 1
 * **Analista**: Leandro Hinckel Silveira
