@@ -31,42 +31,47 @@ Testar as validações dos campos referente ao cadastro de Cliente.
  * **Campo CPF**: 296.978.229-41
  * **Campo e-mail**: systock@gmail.com
 
-* **emailInvalidoTest1**: O campo E-mail fica com a borda vermelha, com a mensagem "O E-mail é inválido" abaixo e o botão de salvar fica desabilitado impedindo o cadastro. Os demais campos são validados corretamente.
+* **emailInvalidoTest1**: O campo E-mail fica com a borda vermelha, com a mensagem "O e-mail do cliente é inválido" abaixo e o botão de salvar fica desabilitado impedindo o cadastro. Os demais campos são validados corretamente.
  * **Campo nome**: Leandro
  * **Campo CPF**: 760.427.142-10
  * **Campo e-mail**: systock@
 
-* **emailInvalidoTest2**: O campo E-mail fica com a borda vermelha, com a mensagem "O E-mail é inválido" abaixo e o botão de salvar fica desabilitado impedindo o cadastro. Os demais campos são validados corretamente.
+* **emailInvalidoTest2**: O campo E-mail fica com a borda vermelha, com a mensagem "O e-mail do cliente é inválido" abaixo e o botão de salvar fica desabilitado impedindo o cadastro. Os demais campos são validados corretamente.
  * **Campo nome**: Leandro
  * **Campo CPF**: 760.427.142-10
  * **Campo e-mail**: @gmail.com
 
-* **emailInvalidoTest3**: O campo E-mail fica com a borda vermelha, com a mensagem "O E-mail é inválido" abaixo e o botão de salvar fica desabilitado impedindo o cadastro. Os demais campos são validados corretamente.
+* **emailInvalidoTest3**: O campo E-mail fica com a borda vermelha, com a mensagem "O e-mail do cliente é inválido" abaixo e o botão de salvar fica desabilitado impedindo o cadastro. Os demais campos são validados corretamente.
  * **Campo nome**: Leandro
  * **Campo CPF**: 760.427.142-10
  * **Campo e-mail**: systock@gmail.
 
-* **emailInvalidoTest4**: O campo E-mail fica com a borda vermelha, com a mensagem "O E-mail é inválido" abaixo e o botão de salvar fica desabilitado impedindo o cadastro. Os demais campos são validados corretamente.
+* **emailInvalidoTest4**: O campo E-mail fica com a borda vermelha, com a mensagem "O e-mail do cliente é inválido" abaixo e o botão de salvar fica desabilitado impedindo o cadastro. Os demais campos são validados corretamente.
  * **Campo nome**: Leandro
  * **Campo CPF**: 760.427.142-10
  * **Campo e-mail**: @
 
-* **nomeVazioTest**: O campo nome fica com a borda vermelha, com a mensagem "O nome é obrigatório" abaixo e o botão de salvar fica desabilitado impedindo o cadastro. Os demais campos são validados corretamente.
+* **nomeVazioTest**: O campo nome fica com a borda vermelha, com a mensagem "O nome do cliente é obrigatório" abaixo e o botão de salvar fica desabilitado impedindo o cadastro. Os demais campos são validados corretamente.
  * **Campo nome**: 
  * **Campo CPF**: 760.427.142-10
  * **Campo e-mail**: systock@gmail.com
 
-* **nomeMinimoTest**: O campo nome fica com a borda vermelha, com a mensagem "O nome não pode " abaixo e o botão de salvar fica desabilitado impedindo o cadastro. Os demais campos são validados corretamente.
- * **Campo nome**: 
+* **nomeMinimoTest**: O campo nome fica com a borda vermelha, com a mensagem "O nome do cliente deve possuir entre 3 e 80 caracteres" abaixo e o botão de salvar fica desabilitado impedindo o cadastro. Os demais campos são validados corretamente.
+ * **Campo nome**: Le
  * **Campo CPF**: 760.427.142-10
  * **Campo e-mail**: systock@gmail.com
 
-* **cpfVazioTest**: O campo CPF fica com a borda vermelha, com a mensagem "O CPF é obrigatório" abaixo e o botão de salvar fica desabilitado impedindo o cadastro. Os demais campos são validados corretamente.
+* **nomeMaximoTest**: O campo nome fica com a borda vermelha, com a mensagem "O nome do cliente deve possuir entre 3 e 80 caracteres" abaixo e o botão de salvar fica desabilitado impedindo o cadastro. Os demais campos são validados corretamente.
+ * **Campo nome**: NomeeNomeeNomeeNomeeNomeeNomeeNomeeNomeeNomeeNomeeNomeeNomeeNomeeNomeeNomeeNomeeeee
+ * **Campo CPF**: 760.427.142-10
+ * **Campo e-mail**: systock@gmail.com
+
+* **cpfVazioTest**: O campo CPF fica com a borda vermelha, com a mensagem "O CPF do cliente é obrigatório" abaixo e o botão de salvar fica desabilitado impedindo o cadastro. Os demais campos são validados corretamente.
  * **Campo nome**: Leandro
- * **Campo CPF**:
+ * **Campo CPF**: 
  * **Campo e-mail**: systock@gmail.com
 
-* **emailVazioTest**: O campo nome fica com a borda vermelha, com a mensagem "O nome é obrigatório" abaixo e o botão de salvar fica desabilitado impedindo o cadastro. Os demais campos são validados corretamente.
+* **emailVazioTest**: O campo nome fica com a borda vermelha, com a mensagem "O e-mail do cliente é obrigatório" abaixo e o botão de salvar fica desabilitado impedindo o cadastro. Os demais campos são validados corretamente.
  * **Campo nome**: Leandro
  * **Campo CPF**: 760.427.142-10
  * **Campo e-mail**:
