@@ -16,7 +16,7 @@ Como um Vendedor, escolher a situação da venda (aberta ou concluida) e confirm
 3. o vendedor pressiona a tecla "Enter" ou clica no botão "Salvar";
 4. o sistema redireciona para a página de "Consultar vendas" exibindo a mensagem "Os dados da venda foram salvos com sucesso";
 
-#### Validações:
+### Regras:
 * **RN001**: Se a opção "venda concluída" for selecionada, o campo "Encontrar cliente..." passa a ser obrigatório, e o botão "Salvar" será habilitado apenas quando um item for adicionado na venda, e o cliente for selecionado.
 
 ### Confirmação
