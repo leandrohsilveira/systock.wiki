@@ -1,5 +1,5 @@
-## CT-R2-UNI-001 - Entidade cliente
-Testar as validações dos campos referente ao cadastro de Cliente.
+## CT-R3-UNI-001 - Entidade usuário
+Testar as validações dos campos referente ao cadastro de Usuário.
 * **Versão**: 1.0.0 release 1
 * **Analista**: Leandro Hinckel Silveira
 * **Testador**:
