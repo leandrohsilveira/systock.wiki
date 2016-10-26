@@ -12,7 +12,7 @@
 		<tr>
 			<td>R1</td>
 			<td>
-				<a href="">CT-R1-UNI-001</a>
+				<a href="Caso-de-teste-Entidade-Produto">CT-R1-UNI-001</a>
 				<br>
 				<strong>Entidade produto</strong>
 				<br>
