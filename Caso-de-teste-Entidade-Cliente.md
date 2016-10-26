@@ -1,4 +1,4 @@
-## CT-R1-UNI-001 - Cadastrar cliente
+## CT-R2-UNI-001 - Entidade cliente
 Testar as validações dos campos referente ao cadastro de Cliente.
 * **Versão**: 1.0.0 release 1
 * **Analista**: Leandro Hinckel Silveira
