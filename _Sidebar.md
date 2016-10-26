@@ -14,5 +14,6 @@
 * Casos de testes:
  * [CT-R1-UNI-001](Caso-de-teste-Entidade-Produto)
  * [CT-R2-UNI-001](Caso-de-teste-Entidade-Cliente)
+ * [CT-R3-UNI-001](Caso-de-teste-Entidade-Usuário)
 
 
