@@ -1,5 +1,3 @@
-# Termo de abertura
-
 - **Titulo**: Systock
 - **Objetivo**: Sistema de gestão de vendas e estoque.
 - **Escopo preliminar**: Permitir ao administrador da empresa, cadastrar funcionários e usuários para estes, determinando suas respectivas funções, administrador, gerente ou vendedor. Permitir ao gerente controlar o estoque da loja, cadastrando novos produtos e/ou adicionando mais itens ao estoque. E por fim, deve ser possível que um vendedor cadastre e edite clientes, e registre vendas para estes.
