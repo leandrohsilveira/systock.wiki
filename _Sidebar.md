@@ -1,5 +1,8 @@
 # [Termo de abertura](Termo-de-Abertura)
-# [Identificação de Testes](Identificacao-de-testes)
+# Descrição de Testes
+* [Identificação de Testes](Identificacao-de-testes)
+* Casos de testes:
+ * [CT-R1-UNI-001](Caso-de-teste-Entidade-Produto)
 # Estórias de usuário
 R4 - Manter venda
 * [EU-R4-001 Selecionar cliente para venda](Selecionar-cliente-para-venda)
