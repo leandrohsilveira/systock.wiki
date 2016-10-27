@@ -17,4 +17,5 @@
  * [CT-R3-UNI-001](Caso-de-teste-Entidade-Usuário)
  * [CT-R5-UNI-001](Caso-de-teste-Entidade-Funcionário)
  * [CT-R7-UNI-001](Validações-de-edição-de-usuário-autenticado)
+ * [CT-R8-UNI-001](Caso-de-teste-para-validações-de-login)
 
