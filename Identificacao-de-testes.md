@@ -132,46 +132,6 @@
         <tr>
             <td>R4</td>
             <td>
-                <a href="">CT-R4-UNI-001</a>
-                <br>
-                <strong>Entidade venda</strong>
-                <br>
-                <i>Testar as validações da entidade Venda</i>
-                <br>
-                <blockquote>Teste unitário</blockquote>
-            </td>
-            <td>
-                <strong>Leandro</strong>
-                <br>
-                <i>18/08/2016</i>
-            </td>
-            <td>Venda.java</td>
-            <td></td>
-        </tr>
-
-        <tr>
-            <td>R4</td>
-            <td>
-                <a href="">CT-R4-UNI-002</a>
-                <br>
-                <strong>Entidade item venda</strong>
-                <br>
-                <i>Testar as validações da entidade ItemVenda</i>
-                <br>
-                <blockquote>Teste unitário</blockquote>
-            </td>
-            <td>
-                <strong>Leandro</strong>
-                <br>
-                <i>18/08/2016</i>
-            </td>
-            <td>ItemVenda.java</td>
-            <td></td>
-        </tr>
-
-        <tr>
-            <td>R4</td>
-            <td>
                 <a href="">CT-R4-INT-001</a>
                 <br>
                 <strong>Cadastrar venda aberta</strong>
