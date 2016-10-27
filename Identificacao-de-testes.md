@@ -213,7 +213,7 @@
         <tr>
             <td>R7</td>
             <td>
-                <a href="">CT-R7-UNI-001</a>
+                <a href="Validações-de-edição-de-usuário-autenticado">CT-R7-UNI-001</a>
                 <br>
                 <strong>Validações de edição de usuário autenticado</strong>
                 <br>
