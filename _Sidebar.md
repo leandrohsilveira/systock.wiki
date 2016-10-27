@@ -1,6 +1,5 @@
 # Documentos principais
 * [Termo de abertura](Termo-de-Abertura)
-* [Plano de testes](Plano-de-Testes)
 
 # Estórias de usuário
 * [EU-R4-001 Selecionar cliente para venda](Selecionar-cliente-para-venda)
