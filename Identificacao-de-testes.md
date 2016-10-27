@@ -173,7 +173,7 @@
         <tr>
             <td>R5</td>
             <td>
-                <a href="">CT-R5-UNI-001</a>
+                <a href="Caso-de-teste-Entidade-Funcionário">CT-R5-UNI-001</a>
                 <br>
                 <strong>Entidade funcionário</strong>
                 <br>
