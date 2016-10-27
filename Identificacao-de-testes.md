@@ -253,7 +253,7 @@
         <tr>
             <td>R8</td>
             <td>
-                <a href="">CT-R8-UNI-001</a>
+                <a href="Caso-de-teste-para-validações-de-login">CT-R8-UNI-001</a>
                 <br>
                 <strong>Validações de login</strong>
                 <br>
