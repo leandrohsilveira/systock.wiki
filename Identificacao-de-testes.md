@@ -92,7 +92,7 @@
         <tr>
             <td>R3</td>
             <td>
-                <a href="">CT-R3-UNI-001</a>
+                <a href="Caso-de-teste-Entidade-Usuário">CT-R3-UNI-001</a>
                 <br>
                 <strong>Entidade usuário</strong>
                 <br>
