@@ -1,4 +1,4 @@
-\#\# Descricao do Defeito
+\#\# Descricao do Defeito<br>
 Uma descricao para o defeito
 
 \* \*\*Caso de teste ID\*\*:<br>
