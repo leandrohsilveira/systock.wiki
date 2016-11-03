@@ -1,5 +1,6 @@
 # Documentos principais
 * [Termo de abertura](Termo-de-Abertura)
+* [Template de defeito](Template-de-defeito)
 
 # Estórias de usuário
 * [EU-R4-001 Selecionar cliente para venda](Selecionar-cliente-para-venda)
