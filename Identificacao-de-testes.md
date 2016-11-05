@@ -52,7 +52,7 @@
         <tr>
             <td>R2</td>
             <td>
-                <a href="">CT-R2-UNI-001</a>
+                <a href="Caso-de-teste-Entidade-Cliente">CT-R2-UNI-001</a>
                 <br>
                 <strong>Entidade cliente</strong>
                 <br>
