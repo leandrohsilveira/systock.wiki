@@ -1,6 +1,6 @@
 \## Execução de casos de testes<br>
 \*\*Identificação de testes\*\*: https://github.com/leandrohsilveira/systock/wiki/Identificacao-de-testes<br>
-\*\*Milestone\*\*: 0.0.2<br>
+\*\*Milestone\*\*:<br>
 \### Checklist<br>
 \* \\[CT-R1-UNI-001]\(../wiki/Caso-de-teste-Entidade-Produto)<br>
 &nbsp;&nbsp;\* \[ ] sucessoTest<br>
