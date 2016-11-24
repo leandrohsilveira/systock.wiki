@@ -20,10 +20,10 @@ Testar as validações dos campos na página de login
     * **Campo login**: admin
     * **Campo senha**: 12345678
 
-* **novaSenhaVaziaTest**: O campo login fica com a borda vermelha, com a mensagem "O login é obrigatório" abaixo e o botão de "Login" fica desabilitado impedindo a autenticação. Os demais campos são validados corretamente.
+* **loginVazioTest**: O campo login fica com a borda vermelha, com a mensagem "O login é obrigatório" abaixo e o botão de "Login" fica desabilitado impedindo a autenticação. Os demais campos são validados corretamente.
     * **Campo login**: 
     * **Campo senha**: 12345678
 
-* **novaSenhaVaziaTest**: O campo senha fica com a borda vermelha, com a mensagem "A senha é obrigatória" abaixo e o botão de "Login" fica desabilitado impedindo a autenticação. Os demais campos são validados corretamente.
+* **senhaVaziaTest**: O campo senha fica com a borda vermelha, com a mensagem "A senha é obrigatória" abaixo e o botão de "Login" fica desabilitado impedindo a autenticação. Os demais campos são validados corretamente.
     * **Campo login**: admin
     * **Campo senha**:
