@@ -1,6 +1,6 @@
 \#\# Descricao do Defeito<br>
-Uma descricao para o defeito
-
+Uma descricao para o defeito<br>
+\* \*\*Execução ID\*\*:<br>
 \* \*\*Caso de teste ID\*\*:<br>
 \* \*\*Modulo afetado\*\*:<br>
 \* \*\*Link acessado\*\*:<br>
