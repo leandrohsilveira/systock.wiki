@@ -1,6 +1,5 @@
 # Documentos principais
 * [Termo de abertura](Termo-de-Abertura)
-* [Template de defeito](Template-de-defeito)
 
 # Estórias de usuário
 * [EU-R4-001 Selecionar cliente para venda](Selecionar-cliente-para-venda)
@@ -19,3 +18,6 @@
  * [CT-R7-UNI-001](Validações-de-edição-de-usuário-autenticado)
  * [CT-R8-UNI-001](Caso-de-teste-para-validações-de-login)
 
+# Templates
+* [Template de defeito](Template-de-defeito)
+* [Template de execução de testes](Template-de-execucao-de-testes)
