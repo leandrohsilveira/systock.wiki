@@ -24,29 +24,29 @@ Testar as validações dos campos referente ao cadastro de Funcionário.
 * **sucessoTest**: Todos os campos são validados corretamente, e com a cor de borda verde e habilitando a opção "Salvar".
     * **Campo nome**: Leandro
     * **Campo cpf**: 204.267.623-39
-    * **Combo cargo**: 12345678
+    * **Combo cargo**: Cargo: Vendedor
 
 * **nomeVazioTest**: O campo nome fica com a borda vermelha, com a mensagem "O nome do funcionário é obrigatório" abaixo e o botão de salvar fica desabilitado impedindo o cadastro. Os demais campos são validados corretamente.
     * **Campo nome**:
     * **Campo cpf**: 204.267.623-39
-    * **Combo cargo**: 12345678
+    * **Combo cargo**: Cargo: Vendedor
 
 * **nomeMinimoTest**: O campo nome fica com a borda vermelha, com a mensagem "O nome do funcionário deve possuir entre 3 e 80 caracteres" abaixo e o botão de salvar fica desabilitado impedindo o cadastro. Os demais campos são validados corretamente.
     * **Campo nome**: Le
     * **Campo cpf**: 204.267.623-39
-    * **Combo cargo**: 12345678
+    * **Combo cargo**: Cargo: Vendedor
 
 * **nomeMaximoTest**: O campo nome fica com a borda vermelha, com a mensagem "O nome do funcionário deve possuir entre 3 e 80 caracteres" abaixo e o botão de salvar fica desabilitado impedindo o cadastro. Os demais campos são validados corretamente.
     * **Campo nome**: NomeeNomeeNomeeNomeeNomeeNomeeNomeeNomeeNomeeNomeeNomeeNomeeNomeeNomeeNomeeNomeeeee
     * **Campo cpf**: 204.267.623-39
-    * **Combo cargo**: 12345678
+    * **Combo cargo**: Cargo: Vendedor
 
 * **cpfVazioTest**: O campo nome fica com a borda vermelha, com a mensagem "O CPF do funcionário é obrigatório" abaixo e o botão de salvar fica desabilitado impedindo o cadastro. Os demais campos são validados corretamente.
     * **Campo nome**: Leandro
     * **Campo cpf**: 
-    * **Combo cargo**: 12345678
+    * **Combo cargo**: Cargo: Vendedor
 
 * **cpfInvalidoTest**: O campo nome fica com a borda vermelha, com a mensagem "O CPF é inválido" abaixo e o botão de salvar fica desabilitado impedindo o cadastro. Os demais campos são validados corretamente.
     * **Campo nome**: Leandro
     * **Campo cpf**: 204.268.828-89
-    * **Combo cargo**: 12345678
+    * **Combo cargo**: Cargo: Vendedor
