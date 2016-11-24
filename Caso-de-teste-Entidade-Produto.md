@@ -13,7 +13,7 @@ Testar as validações dos campos referente ao cadastro de Produto.
 ## Passos
 1. Autenticar-se com o usuário "gerente" e senha "12345678".
  * O sistema autentica o usuário e exibe a página de minhas vendas.
-2. Posicionar o ponteiro do mouse sobre o menu "Produto".
+2. Clicar no menu "Produto".
  * O sistema exibe os sub-itens de menu "Cadastrar" e "Consultar".
 3. Clicar no sub-item "Cadastrar" do menu "Produto".
  * O sistema exibe a tela de "Formulário de Produto".
