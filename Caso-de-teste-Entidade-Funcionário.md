@@ -13,7 +13,7 @@ Testar as validações dos campos referente ao cadastro de Funcionário.
 ## Passos
 1. Autenticar-se com o usuário "admin" e senha "12345678".
  * O sistema autentica o usuário e exibe a página de minhas vendas.
-2. Posicionar o ponteiro do mouse sobre o menu "Funcionário".
+2. Clicar no menu "Funcionário".
  * O sistema exibe os sub-itens de menu "Cadastrar" e "Consultar".
 3. Clicar no sub-item "Cadastrar" do menu "Funcionário".
  * O sistema exibe a tela de "Formulário de Funcionário".
