@@ -15,7 +15,7 @@ Testar as validações dos campos na página de alterar dados do usuário autent
 ## Passos
 1. Autenticar-se com o usuário "vendedor" e senha "12345678".
  * O sistema autentica o usuário e exibe a página de minhas vendas.
-2. Posicionar o ponteiro do mouse sobre o menu "Olá, NOME_DO_FUNCIONARIO".
+2. Clicar no menu "Olá, NOME_DO_FUNCIONARIO".
  * O sistema exibe os sub-itens de menu "Editar meu usuário", "Trocar senha" e "Logout".
 3. Clicar no sub-item "Editar meu usuário".
  * O sistema exibe a tela de "Meus dados".
